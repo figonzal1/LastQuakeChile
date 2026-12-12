@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.11.1](https://github.com/figonzal1/LastQuakeChile/compare/v1.11.0...v1.11.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **quakes:** clear unparseable local cache instead of failing every launch ([7438440](https://github.com/figonzal1/LastQuakeChile/commit/7438440a04ef427052d27546a08cd3506b29d777))
+* **quakes:** clear unparseable local cache instead of failing every launch ([cdf7da1](https://github.com/figonzal1/LastQuakeChile/commit/cdf7da15763b7832879b4c7f592ec1b919752eab))
+
 ## [1.11.0](https://github.com/figonzal1/LastQuakeChile/compare/v1.10.0...v1.11.0) (2026-10-05)
 
 
